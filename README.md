@@ -89,7 +89,7 @@
 
 <p align="center">
   <a href="https://github.com/jaineelkhatri#year-list">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaineelkhatri&amp;days=31&amp;bg_color=111820&amp;color=D7E3F4&amp;line=58A6FF&amp;point=3FB950&amp;area=true&amp;area_color=245A87&amp;hide_border=true&amp;custom_title=Last%2031%20days" alt="GitHub contribution activity for the last 31 days" />
+    <img width="100%" src="https://raw.githubusercontent.com/jaineelkhatri/jaineelkhatri/output/activity-365d.svg" alt="Daily GitHub contributions and seven-day average over the last 365 days" />
   </a>
 </p>
 
