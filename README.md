@@ -105,6 +105,17 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaineelkhatri/jaineelkhatri/output/contribution-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/jaineelkhatri/jaineelkhatri/output/contribution-snake.svg" alt="Animated snake moving across Jaineel Khatri's GitHub contributions" />
+  </picture>
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 <p align="center">
